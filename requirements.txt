@@ -1,0 +1,11 @@
+streamlit
+torch
+transformers
+pillow
+sentencepiece
+tensorflow
+joblib
+scikit-learn
+pandas
+numpy
+nltk

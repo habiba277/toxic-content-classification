@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+
+models/*.pth
+models/*.npy
+models/*.txt
+models/*.pkl
+
+uploads/
+
+database/*.db
+
+Final Evaluation.png
+Evaluation confusion Matrix2.png
+confusion Matrix.png
+
+.env
+
+.cache/
